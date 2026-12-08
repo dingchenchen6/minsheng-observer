@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T01:56:07.985803+00:00",
+  "updated_at": "2026-12-08T23:30:28.883930+00:00",
   "edition": {
     "slot": "morning",
     "slot_label": "早报",
-    "date_label": "2026年12月08日 早报",
-    "timestamp_label": "2026年12月08日 09:56（北京时间）"
+    "date_label": "2026年12月09日 早报",
+    "timestamp_label": "2026年12月09日 07:30（北京时间）"
   },
   "summary_cards": [
     {
@@ -37,9 +37,9 @@
   "express_brief": {
     "edition_slot": "morning",
     "edition_label": "早报",
-    "edition_date_label": "2026年12月08日 早报",
-    "edition_timestamp_label": "2026年12月08日 09:56（北京时间）",
-    "headline": "2026年12月08日 早报重点关注“民生”与“住房”",
+    "edition_date_label": "2026年12月09日 早报",
+    "edition_timestamp_label": "2026年12月09日 07:30（北京时间）",
+    "headline": "2026年12月09日 早报重点关注“民生”与“住房”",
     "summary": "本站按早报节奏自动汇总热点、社媒快照、证据库、讨论摘录和报告入口，帮助判断哪些议题值得继续盯。",
     "sections": [
       {
